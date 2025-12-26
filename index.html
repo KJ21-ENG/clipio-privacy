@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Clipio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #000000;
+            --secondary: #ffffff;
+            --accent: #FFD600;
+            /* soft brutalist yellow */
+            --bg: #F0F0F0;
+            --card-border: 3px solid #000000;
+            --card-shadow: 8px 8px 0px #000000;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg);
+            color: var(--primary);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--secondary);
+            border: var(--card-border);
+            box-shadow: var(--card-shadow);
+            padding: 60px;
+        }
+
+        header {
+            margin-bottom: 40px;
+            border-bottom: var(--card-border);
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            margin-bottom: 10px;
+            display: inline-block;
+            background: var(--accent);
+            padding: 5px 15px;
+            border: 3px solid #000;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            text-decoration: underline;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            font-weight: 400;
+        }
+
+        ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .update-date {
+            font-weight: 600;
+            color: #666;
+            margin-bottom: 30px;
+            display: block;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: var(--card-border);
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        strong {
+            font-weight: 800;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <span class="update-date">Last updated: December 26, 2025</span>
+        </header>
+
+        <section>
+            <p><strong>Clipio</strong> ("the App") is a local-first clipboard manager built with transparency and user
+                privacy at its core. This policy explains how we handle your information.</p>
+
+            <h2>1. Local-First Data Storage</h2>
+            <p>Clipio is designed to respect your privacy by keeping everything on your machine. <strong>We do not
+                    collect, store, or transmit your clipboard data to any external servers.</strong></p>
+            <ul>
+                <li>All clipboard history (text and images) is stored locally on your device.</li>
+                <li>Data is saved in a secure application folder (Local App Data).</li>
+                <li>You can clear your history or delete specific entries at any time within the app.</li>
+            </ul>
+
+            <h2>2. Information Collection</h2>
+            <p>The app monitors your system clipboard and a user-defined screenshot folder only when the app is running.
+                This is necessary to provide the core functionality of the clipboard manager.</p>
+            <ul>
+                <li><strong>Clipboard Data:</strong> Only captured locally to provide history.</li>
+                <li><strong>Screenshots:</strong> If enabled, the app monitors your chosen folder to add new screenshots
+                    to your local history.</li>
+            </ul>
+
+            <h2>3. Third-Party Services</h2>
+            <p>Clipio does not use any third-party analytics, tracking, or advertising SDKs. We do not use cookies or
+                any automated tracking mechanisms.</p>
+
+            <h2>4. Permissions</h2>
+            <p>To function correctly on macOS, the App may request the following permissions:</p>
+            <ul>
+                <li><strong>Accessibility:</strong> Required to provide the seamless popover interface and clipboard
+                    monitoring.</li>
+                <li><strong>File System:</strong> Required to read and write your local history file and monitor your
+                    screenshot folder.</li>
+            </ul>
+
+            <h2>5. Changes to This Policy</h2>
+            <p>We may update our Privacy Policy from time to time. We will notify you of any changes by updating the
+                "Last updated" date at the top of this page.</p>
+
+            <h2>6. Contact Us</h2>
+            <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.</p>
+        </section>
+
+        <footer>
+            &copy; 2025 Clipio App. Built with Tauri & React.
+        </footer>
+    </div>
+</body>
+
+</html>
